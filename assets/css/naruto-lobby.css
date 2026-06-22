@@ -1,0 +1,91 @@
+body {
+  background: url('../images/naruto-lobby-bg.jpg') no-repeat center center fixed;
+  background-size: cover;
+  margin: 0;
+  color: #fff;
+  font-family: 'Bangers', cursive;
+  position: relative;
+}
+
+/* Overlay for readability */
+body::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.6); /* darkens background */
+  z-index: -1;
+}
+
+.lobby-container {
+  background: rgba(0,0,0,0.7);
+  padding: 40px;
+  border-radius: 12px;
+  margin: 50px auto;
+  width: 80%;
+  box-shadow: 0 0 20px #ff4500;
+}
+
+.lobby-title {
+  font-size: 48px;
+  color: #ff4500;
+  text-shadow: 2px 2px 8px #000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+}
+
+.title-icon {
+  width: 50px;
+  height: auto;
+}
+
+.category-section, .mode-section {
+  margin: 30px 0;
+  color:#00bfff;
+}
+
+.category-btn, .mode-btn {
+  background: linear-gradient(135deg, #ff4500, #b22222);
+  border: none;
+  border-radius: 8px;
+  padding: 15px 25px;
+  margin: 10px;
+  font-size: 18px;
+  color: #fff;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.category-btn:hover, .mode-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 12px #ff6347;
+}
+
+.nav-links a {
+  margin: 0 15px;
+  color: #ff6347;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+.nav-links a:hover {
+  text-shadow: 0 0 8px #ff4500;
+}
+
+.category-btn {
+  background: linear-gradient(135deg, #ff4500, #b22222);
+  border: none;
+  border-radius: 8px;
+  padding: 15px 25px;
+  margin: 10px;
+  font-size: 18px;
+  color: #fff;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.category-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 12px #ff6347;
+}

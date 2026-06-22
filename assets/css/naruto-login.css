@@ -1,0 +1,128 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: url('../images/naruto-bg.jpg') no-repeat center center fixed;
+  background-size: cover;
+  height: 100vh;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+}
+
+/* Optional dark overlay to make login box pop */
+body::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  z-index: -1; /* ensures overlay sits behind content */
+}
+
+
+/* Login box */
+.login-container {
+  position: relative;
+  z-index: 1;
+}
+
+.login-box {
+  background: rgba(30, 30, 30, 0.85);
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(255, 69, 0, 0.5);
+  width: 350px;
+  text-align: center;
+}
+
+/* Title */
+.title {
+  font-family: 'Bangers', cursive;
+  font-size: 48px;
+  color: #ff4500;
+  text-shadow: 
+    2px 2px 0 #000, 
+    4px 4px 0 #b22222, 
+    6px 6px 12px rgba(255, 69, 0, 0.7);
+  letter-spacing: 3px;
+  margin-bottom: 10px;
+  animation: glow 2s ease-in-out infinite alternate;
+}
+
+/* Glow animation */
+@keyframes glow {
+  from {
+    text-shadow: 
+      2px 2px 0 #000, 
+      4px 4px 0 #b22222, 
+      6px 6px 12px rgba(255, 69, 0, 0.7);
+  }
+  to {
+    text-shadow: 
+      2px 2px 0 #000, 
+      4px 4px 0 #ff6347, 
+      8px 8px 20px rgba(255, 140, 0, 1);
+  }
+}
+
+
+.subtitle {
+  color: #ccc;
+  margin-bottom: 20px;
+}
+
+/* Inputs */
+input[type="email"],
+input[type="password"] {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 8px;
+  background: #222;
+  color: #fff;
+  outline: none;
+}
+
+input:focus {
+  box-shadow: 0 0 8px #ff4500;
+}
+
+/* Button */
+button {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(135deg, #ff4500, #b22222);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+/* Error message */
+.error {
+  background: #ffdddd;
+  color: #d8000c;
+  padding: 10px;
+  border-radius: 6px;
+  margin-bottom: 15px;
+}
+
+/* Register link */
+.register {
+  margin-top: 15px;
+  color: #ccc;
+}
+
+.register a {
+  color: #ff4500;
+  text-decoration: none;
+}

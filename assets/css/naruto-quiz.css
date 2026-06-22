@@ -1,0 +1,60 @@
+body {
+  background: url('../images/quiz-bg.jpg') no-repeat center center fixed;
+  background-size: cover;
+  font-family: 'Bangers', cursive;
+  color: #fff;
+  margin: 0;
+}
+
+.container {
+  background: rgba(0,0,0,0.7);
+  padding: 30px;
+  border-radius: 12px;
+  max-width: 700px;
+  margin: 80px auto;
+  box-shadow: 0 0 20px #ff4500;
+}
+
+h2 {
+  color: #ffd700;
+  text-shadow: 2px 2px 6px #000;
+  margin-bottom: 20px;
+}
+
+h3 {
+  color: #00bfff;
+  text-shadow: 1px 1px 4px #000;
+}
+
+label {
+  display: block;
+  margin: 10px 0;
+  font-size: 18px;
+}
+
+input[type="radio"] {
+  margin-right: 10px;
+}
+
+button {
+  background: linear-gradient(135deg, #ff4500, #b22222);
+  border: none;
+  border-radius: 8px;
+  padding: 12px 25px;
+  margin-top: 20px;
+  font-size: 18px;
+  color: #fff;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 12px #ff6347;
+}
+
+#timer {
+  margin-top: 15px;
+  font-size: 20px;
+  color: #ffd700;
+}
